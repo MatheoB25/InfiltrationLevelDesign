@@ -1,0 +1,10 @@
+Breadcrumbs 'Parallel'
+ - None.DirectionalLightComponent_8
+ - UnbatchedLights
+ - DirectLighting
+ - Lights
+ - RenderDeferredLighting
+ - Scene
+ - RenderGraphExecute - /ViewFamilies
+ - SceneRender - ViewFamilies
+ - Frame 203972
